@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task 3 – Web Scraper for News Headlines
 
 ## Project Overview
@@ -85,3 +86,7 @@ Successfully developed a Python web scraper that automates news headline collect
 
 ## Author
 Python Developer Internship – Task 3
+=======
+# News-Headline-Scraper
+Developed a Python-based web scraper using Requests and BeautifulSoup to extract top news headlines from BBC News. Implemented HTTP GET requests, HTML parsing, duplicate removal, and exception handling. Successfully extracted 15 headlines and stored them in a text file.
+>>>>>>> 742c41e1fe4c3db4331c749eb29edcbf991efa02
